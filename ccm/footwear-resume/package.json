@@ -1,0 +1,13 @@
+{
+  "name": "footwear-resume",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Footwear Pattern Engineer 웹 이력서",
+  "scripts": {
+    "build:css": "tailwindcss -i ./css/tailwind.input.css -o ./css/tailwind.css --minify",
+    "watch:css": "tailwindcss -i ./css/tailwind.input.css -o ./css/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}
